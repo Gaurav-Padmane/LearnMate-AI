@@ -1,0 +1,107 @@
+
+# =====================================
+# ENVIRONMENT VARIABLES & SECRETS
+# =====================================
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# =====================================
+# PYTHON
+# =====================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# =====================================
+# AI / ML MODELS
+# =====================================
+models/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.gguf
+*.bin
+
+# Hugging Face cache
+.cache/
+huggingface_cache/
+
+# =====================================
+# LANGCHAIN / LANGGRAPH
+# =====================================
+.langchain/
+.langgraph_api/
+langgraph.json.tmp
+
+# =====================================
+# DATABASES & VECTOR STORES
+# =====================================
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+chromadb/
+vector_store/
+faiss_index/
+data/indexes/
+
+# =====================================
+# LOGS & TEMPORARY FILES
+# =====================================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# =====================================
+# FRONTEND (REACT / VITE)
+# =====================================
+node_modules/
+dist/
+build/
+.next/
+out/
+coverage/
+.vite/
+
+# =====================================
+# IDE & EDITORS
+# =====================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =====================================
+# OS FILES
+# =====================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================================
+# PYTHON PACKAGING
+# =====================================
+dist/
+build/
+pip-wheel-metadata/
