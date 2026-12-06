@@ -9,7 +9,13 @@ from src.utils.error_handlers import register_error_handlers
 
 app = Flask(__name__)
 
-CORS(app, origins=["http://localhost:5173"])
+CORS(
+    app,
+    origins=[
+        "http://localhost:5173",
+        "https://learnmate-git-main-gaurav-1e4d.vercel.app",
+    ],
+)
 
 register_error_handlers(app)
 
