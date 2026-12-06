@@ -9,5 +9,5 @@ llm = ChatOpenAI(
     base_url="https://integrate.api.nvidia.com/v1",
     api_key=os.environ["NVIDIA_API_KEY"],
     temperature=0.1,
-    max_tokens=1024
+    max_tokens=4096
 )
