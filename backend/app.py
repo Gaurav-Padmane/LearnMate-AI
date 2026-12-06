@@ -13,7 +13,7 @@ CORS(
     app,
     origins=[
         "http://localhost:5173",
-        "https://learnmate-git-main-gaurav-1e4d.vercel.app",
+        "https://learnmate-peach.vercel.app",
     ],
 )
 
